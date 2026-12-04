@@ -918,5 +918,313 @@
     "poster": "assets/posters/dev-text-localhost.webp",
     "chat": "assets/chat/dev-text-localhost.gif",
     "emoji": "assets/emojis/dev-text-localhost.gif"
+  },
+  {
+    "id": "naiwa-field-dance",
+    "title": "田间散心",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "跳舞",
+      "散心"
+    ],
+    "file": "assets/gifs/naiwa-field-dance.gif",
+    "poster": "assets/posters/naiwa-field-dance.webp",
+    "motion": "奶蛙在田间悲伤跳舞",
+    "emoji": "assets/emojis/naiwa-field-dance.gif"
+  },
+  {
+    "id": "naiwa-suit-dance",
+    "title": "西装也要跳舞",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "西装",
+      "跳舞"
+    ],
+    "file": "assets/gifs/naiwa-suit-dance.gif",
+    "poster": "assets/posters/naiwa-suit-dance.webp",
+    "motion": "西装奶蛙在人群间交叉步跳舞",
+    "emoji": "assets/emojis/naiwa-suit-dance.gif"
+  },
+  {
+    "id": "naiwa-trip",
+    "title": "当场滑倒",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "奔跑",
+      "摔倒"
+    ],
+    "file": "assets/gifs/naiwa-trip.gif",
+    "poster": "assets/posters/naiwa-trip.webp",
+    "motion": "奶蛙在马路上奔跑摔倒",
+    "emoji": "assets/emojis/naiwa-trip.gif"
+  },
+  {
+    "id": "naiwa-window-laugh",
+    "title": "隔窗偷笑",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "偷笑",
+      "窗边"
+    ],
+    "file": "assets/gifs/naiwa-window-laugh.gif",
+    "poster": "assets/posters/naiwa-window-laugh.webp",
+    "motion": "奶蛙在窗边大笑",
+    "emoji": "assets/emojis/naiwa-window-laugh.gif"
+  },
+  {
+    "id": "naiwa-alarm",
+    "title": "再睡五分钟",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "起床",
+      "闹钟",
+      "赖床"
+    ],
+    "file": "assets/gifs/naiwa-alarm.gif",
+    "poster": "assets/posters/naiwa-alarm.webp",
+    "motion": "奶蛙拍碎闹钟继续睡觉",
+    "emoji": "assets/emojis/naiwa-alarm.gif"
+  },
+  {
+    "id": "naiwa-bike",
+    "title": "骑车翻车",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "单车",
+      "脚滑"
+    ],
+    "file": "assets/gifs/naiwa-bike.gif",
+    "poster": "assets/posters/naiwa-bike.webp",
+    "motion": "奶蛙骑单车脚滑",
+    "emoji": "assets/emojis/naiwa-bike.gif"
+  },
+  {
+    "id": "naiwa-rain",
+    "title": "雨中沉思",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "下雨",
+      "思考"
+    ],
+    "file": "assets/gifs/naiwa-rain.gif",
+    "poster": "assets/posters/naiwa-rain.webp",
+    "motion": "奶蛙在雨中思考人生",
+    "emoji": "assets/emojis/naiwa-rain.gif"
+  },
+  {
+    "id": "naiwa-boxing",
+    "title": "奶蛙出拳",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "拳击",
+      "加油"
+    ],
+    "file": "assets/gifs/naiwa-boxing.gif",
+    "poster": "assets/posters/naiwa-boxing.webp",
+    "motion": "奶蛙拳击",
+    "emoji": "assets/emojis/naiwa-boxing.gif"
+  },
+  {
+    "id": "naiwa-rooftop",
+    "title": "天台高抬腿",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "天台",
+      "抬腿"
+    ],
+    "file": "assets/gifs/naiwa-rooftop.gif",
+    "poster": "assets/posters/naiwa-rooftop.webp",
+    "motion": "奶蛙天台妖娆高抬腿",
+    "emoji": "assets/emojis/naiwa-rooftop.gif"
+  },
+  {
+    "id": "naiwa-double-laugh",
+    "title": "一起笑出声",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "捧腹大笑",
+      "快乐"
+    ],
+    "file": "assets/gifs/naiwa-double-laugh.gif",
+    "poster": "assets/posters/naiwa-double-laugh.webp",
+    "motion": "两只奶蛙并肩捧腹大笑",
+    "emoji": "assets/emojis/naiwa-double-laugh.gif"
+  },
+  {
+    "id": "naiwa-flip",
+    "title": "空翻翻车",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "空翻",
+      "摔倒"
+    ],
+    "file": "assets/gifs/naiwa-flip.gif",
+    "poster": "assets/posters/naiwa-flip.webp",
+    "motion": "奶蛙空翻后摔在地上",
+    "emoji": "assets/emojis/naiwa-flip.gif"
+  },
+  {
+    "id": "naiwa-stage",
+    "title": "墨镜登场",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "墨镜",
+      "跳舞"
+    ],
+    "file": "assets/gifs/naiwa-stage.gif",
+    "poster": "assets/posters/naiwa-stage.webp",
+    "motion": "墨镜奶蛙登台跳舞",
+    "emoji": "assets/emojis/naiwa-stage.gif"
+  },
+  {
+    "id": "naiwa-head-pat",
+    "title": "贴墙挨拍",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶家军",
+      "拍头",
+      "贴墙"
+    ],
+    "file": "assets/gifs/naiwa-head-pat.gif",
+    "poster": "assets/posters/naiwa-head-pat.webp",
+    "motion": "奶蛙贴墙被拍头",
+    "emoji": "assets/emojis/naiwa-head-pat.gif"
+  },
+  {
+    "id": "feidudu-idle",
+    "title": "摸会儿鱼",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-idle.gif",
+    "poster": "assets/posters/feidudu-idle.webp",
+    "motion": "待机",
+    "emoji": "assets/emojis/feidudu-idle.gif"
+  },
+  {
+    "id": "feidudu-waving",
+    "title": "收到收到",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-waving.gif",
+    "poster": "assets/posters/feidudu-waving.webp",
+    "motion": "挥手",
+    "emoji": "assets/emojis/feidudu-waving.gif"
+  },
+  {
+    "id": "feidudu-failed",
+    "title": "当场裂开",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-failed.gif",
+    "poster": "assets/posters/feidudu-failed.webp",
+    "motion": "失败",
+    "emoji": "assets/emojis/feidudu-failed.gif"
+  },
+  {
+    "id": "feidudu-jumping",
+    "title": "好耶",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-jumping.gif",
+    "poster": "assets/posters/feidudu-jumping.webp",
+    "motion": "跳跃",
+    "emoji": "assets/emojis/feidudu-jumping.gif"
+  },
+  {
+    "id": "feidudu-running-left",
+    "title": "先溜一步",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-running-left.gif",
+    "poster": "assets/posters/feidudu-running-left.webp",
+    "motion": "向左奔跑",
+    "emoji": "assets/emojis/feidudu-running-left.gif"
+  },
+  {
+    "id": "feidudu-waiting",
+    "title": "等你回复",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-waiting.gif",
+    "poster": "assets/posters/feidudu-waiting.webp",
+    "motion": "等待",
+    "emoji": "assets/emojis/feidudu-waiting.gif"
+  },
+  {
+    "id": "feidudu-review",
+    "title": "让我看看",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-review.gif",
+    "poster": "assets/posters/feidudu-review.webp",
+    "motion": "查看",
+    "emoji": "assets/emojis/feidudu-review.gif"
+  },
+  {
+    "id": "feidudu-running",
+    "title": "火速赶来",
+    "category": "肥嘟嘟",
+    "tags": [
+      "美团",
+      "肥嘟嘟",
+      "动作"
+    ],
+    "file": "assets/gifs/feidudu-running.gif",
+    "poster": "assets/posters/feidudu-running.webp",
+    "motion": "奔跑",
+    "emoji": "assets/emojis/feidudu-running.gif"
   }
 ]

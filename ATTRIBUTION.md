@@ -53,3 +53,303 @@
 - 许可证：https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
 新增外部图片时，请另行记录来源和授权，不要将聊天群下载的图片自动视为允许公开发布。
+
+## 本批奶蛙 GIF 来源（13 张）
+
+本批原 GIF 按原样收录；静态封面和 128×128 Emoji 从对应原 GIF 导出。下列文件名与站点清单一致。
+
+### 01–02、05–09、12–13：musemantic/NaiLoong
+
+上游仓库：<https://github.com/musemantic/NaiLoong>。以下原文件均固定到来源记录中的提交；仓库 README 说明，表情图片由贡献者 Fork 仓库的 `image` 分支托管，主仓库负责集中展示。该仓库在对应提交点提供 MIT License，但仓库代码许可不自动证明每一张第三方图片均可再分发。
+
+- `naiwa-field-dance.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/7b3510220121bd0034b97f0005bd78b7b27c9303/assets/memes/naiwa_0010.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0248>。
+- `naiwa-suit-dance.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/7b3510220121bd0034b97f0005bd78b7b27c9303/assets/memes/naiwa_0005.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0251>。
+- `naiwa-alarm.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/a7b1122cbccbb16e5f47e3f49742cad3d59bd161/assets/memes/naiwa_0157.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0277>。
+- `naiwa-bike.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/7b3510220121bd0034b97f0005bd78b7b27c9303/assets/memes/naiwa_0013.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0287>。
+- `naiwa-rain.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/ab974a47c2a5e731a22ff9f5a7f23f60e62c3fd9/assets/memes/naiwa_0050.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0289>。
+- `naiwa-boxing.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/7b3510220121bd0034b97f0005bd78b7b27c9303/assets/memes/naiwa_0016.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0301>。
+- `naiwa-rooftop.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/e55570fa0311d6437997124347da2b5df9a4329b/assets/memes/naiwa_0101.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0309>。
+- `naiwa-stage.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0240.gif>；图库条目 <https://naiwahub.com/zh/memes/github-naiwa-c13f8635f17d>。
+- `naiwa-head-pat.gif`：原图条目 <https://github.com/musemantic/NaiLoong/blob/8d6b2febb30a7ffe9e9ea67bc42760a72dff4f1e/assets/memes/naiwa_0242.gif>；图库条目 <https://naiwahub.com/zh/memes/github-naiwa-f1d0a2f59214>。
+
+### 03–04、10–11：GeorgeNaNN/nailong-memes
+
+上游仓库：<https://github.com/GeorgeNaNN/nailong-memes>。仓库 README 将其说明为奶龙 GIF/静态表情包资源仓库，并称图片作为插件默认图库资源提供下载；这说明仓库允许其图库分发，但不替代原始图片权利人的授权。以下原文件均固定到来源记录中的提交。
+
+- `naiwa-trip.gif`：原图条目 <https://github.com/GeorgeNaNN/nailong-memes/blob/ea5703e70ddbdc666de6be25c8a8f905a2203863/gif/9DE033DCF63AB64C8CE32A908C8D9142.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0253>。
+- `naiwa-window-laugh.gif`：原图条目 <https://github.com/GeorgeNaNN/nailong-memes/blob/ea5703e70ddbdc666de6be25c8a8f905a2203863/gif/97A9E87BDC655827B19A125FDC20D9CD.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0263>。
+- `naiwa-double-laugh.gif`：原图条目 <https://github.com/GeorgeNaNN/nailong-memes/blob/ea5703e70ddbdc666de6be25c8a8f905a2203863/gif/E85E803CBBCE980B18ABAFC5083F645C.gif>；图库条目 <https://naiwahub.com/zh/memes/dot-naiwa-0326>。
+- `naiwa-flip.gif`：原图条目 <https://github.com/GeorgeNaNN/nailong-memes/blob/ea5703e70ddbdc666de6be25c8a8f905a2203863/gif/561104D6641630163307F69453126EF1.gif>；图库条目 <https://naiwahub.com/zh/memes/gh-nailong-memes-e697242e08cc>。
+
+`nailong-memes` 对应提交点的 `LICENSE` 文本如下：
+
+```text
+MIT License
+
+Copyright (c) 2026 Zhinan Qiao
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### 图库权利说明
+
+NaiwaHub 对上述条目显示“素材权利：尚未核实，权利归相应权利人”。其社区条款同时明确：素材可供下载不代表取得商用、改编、商标、肖像或其他用途的许可；网站代码许可证不适用于第三方图片，原来源附带的许可条件继续保留。因此，本节是来源与署名记录，不构成对 13 张 GIF 的再分发或商业使用授权；实际发布前仍应核对具体图片权利人及许可。
+
+## 本批肥嘟嘟 GIF 来源（8 张）
+
+本批原始素材来自 <https://github.com/peibingchen/You-are-really-bold>，固定到提交 `4398a97bb2212919f530b1e168ae2828c477b0eb` 的 `assets/runtime-previews/` 目录。下列原始 WebP 按原动作转码为 GIF；封面和紧凑 Emoji 从对应结果导出，未添加 `chat` 资源。部分 GIF 另制作衍生聊天字幕，仅用于本项目展示，不改变原始素材的来源记录。
+
+- `feidudu-idle.gif`：`assets/runtime-previews/idle.webp`；标题「摸会儿鱼」。
+- `feidudu-waving.gif`：`assets/runtime-previews/waving.webp`；标题「收到收到」。
+- `feidudu-failed.gif`：`assets/runtime-previews/failed.webp`；标题「当场裂开」。
+- `feidudu-jumping.gif`：`assets/runtime-previews/jumping.webp`；标题「好耶」。
+- `feidudu-running-left.gif`：`assets/runtime-previews/running-left.webp`；标题「先溜一步」。
+- `feidudu-waiting.gif`：`assets/runtime-previews/waiting.webp`；标题「等你回复」。
+- `feidudu-review.gif`：`assets/runtime-previews/review.webp`；标题「让我看看」。
+- `feidudu-running.gif`：`assets/runtime-previews/running.webp`；标题「火速赶来」。
+
+本批为非官方、粉丝制作内容，不代表美团、肥嘟嘟或其他相关品牌、角色、商标权利人的官方授权、背书或关联。Apache License 2.0 仅覆盖其适用的版权贡献，不授予第三方名称、商标、角色、视觉开发素材或其他外部资产的权利；公开或商业发布完整素材前，仍需由维护者确认相应权利。
+
+以下为本地来源归档 `C:\Users\82742\AppData\Local\Temp\hatch_feidudu_2qb5i705\LICENSE` 的完整 LICENSE 文本：
+
+```text
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. Definitions.
+
+   "License" shall mean the terms and conditions for use, reproduction,
+   and distribution as defined by Sections 1 through 9 of this document.
+
+   "Licensor" shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+
+   "Legal Entity" shall mean the union of the acting entity and all
+   other entities that control, are controlled by, or are under common
+   control with that entity. For the purposes of this definition,
+   "control" means (i) the power, direct or indirect, to cause the
+   direction or management of such entity, whether by contract or
+   otherwise, or (ii) ownership of fifty percent (50%) or more of the
+   outstanding shares, or (iii) beneficial ownership of such entity.
+
+   "You" (or "Your") shall mean an individual or Legal Entity
+   exercising permissions granted by this License.
+
+   "Source" form shall mean the preferred form for making modifications,
+   including but not limited to software source code, documentation
+   source, and configuration files.
+
+   "Object" form shall mean any form resulting from mechanical
+   transformation or translation of a Source form, including but
+   not limited to compiled object code, generated documentation,
+   and conversions to other media types.
+
+   "Work" shall mean the work of authorship, whether in Source or
+   Object form, made available under the License, as indicated by a
+   copyright notice that is included in or attached to the work
+   (an example is provided in the Appendix below).
+
+   "Derivative Works" shall mean any work, whether in Source or Object
+   form, that is based on (or derived from) the Work and for which the
+   editorial revisions, annotations, elaborations, or other modifications
+   represent, as a whole, an original work of authorship. For the purposes
+   of this License, Derivative Works shall not include works that remain
+   separable from, or merely link (or bind by name) to the interfaces of,
+   the Work and Derivative Works thereof.
+
+   "Contribution" shall mean any work of authorship, including
+   the original version of the Work and any modifications or additions
+   to that Work or Derivative Works thereof, that is intentionally
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   or by an individual or Legal Entity authorized to submit on behalf of
+   the copyright owner. For the purposes of this definition, "submitted"
+   means any form of electronic, verbal, or written communication sent
+   to the Licensor or its representatives, including but not limited to
+   communication on electronic mailing lists, source code control systems,
+   and issue tracking systems that are managed by, or on behalf of, the
+   Licensor for the purpose of discussing and improving the Work, but
+   excluding communication that is conspicuously marked or otherwise
+   designated in writing by the copyright owner as "Not a Contribution."
+
+   "Contributor" shall mean Licensor and any individual or Legal Entity
+   on behalf of whom a Contribution has been received by Licensor and
+   subsequently incorporated within the Work.
+
+2. Grant of Copyright License. Subject to the terms and conditions of
+   this License, each Contributor hereby grants to You a perpetual,
+   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+   copyright license to reproduce, prepare Derivative Works of,
+   publicly display, publicly perform, sublicense, and distribute the
+   Work and such Derivative Works in Source or Object form.
+
+3. Grant of Patent License. Subject to the terms and conditions of
+   this License, each Contributor hereby grants to You a perpetual,
+   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+   (except as stated in this section) patent license to make, have made,
+   use, offer to sell, sell, import, and otherwise transfer the Work,
+   where such license applies only to those patent claims licensable
+   by such Contributor that are necessarily infringed by their
+   Contribution(s) alone or by combination of their Contribution(s)
+   with the Work to which such Contribution(s) was submitted. If You
+   institute patent litigation against any entity (including a
+   cross-claim or counterclaim in a lawsuit) alleging that the Work
+   or a Contribution incorporated within the Work constitutes direct
+   or contributory patent infringement, then any patent licenses
+   granted to You under this License for that Work shall terminate
+   as of the date such litigation is filed.
+
+4. Redistribution. You may reproduce and distribute copies of the
+   Work or Derivative Works thereof in any medium, with or without
+   modifications, and in Source or Object form, provided that You
+   meet the following conditions:
+
+   (a) You must give any other recipients of the Work or
+       Derivative Works a copy of this License; and
+
+   (b) You must cause any modified files to carry prominent notices
+       stating that You changed the files; and
+
+   (c) You must retain, in the Source form of any Derivative Works
+       that You distribute, all copyright, patent, trademark, and
+       attribution notices from the Source form of the Work,
+       excluding those notices that do not pertain to any part of
+       the Derivative Works; and
+
+   (d) If the Work includes a "NOTICE" text file as part of its
+       distribution, then any Derivative Works that You distribute must
+       include a readable copy of the attribution notices contained
+       within such NOTICE file, excluding those notices that do not
+       pertain to any part of the Derivative Works, in at least one
+       of the following places: within a NOTICE text file distributed
+       as part of the Derivative Works; within the Source form or
+       documentation, if provided along with the Derivative Works; or,
+       within a display generated by the Derivative Works, if and
+       wherever such third-party notices normally appear. The contents
+       of the NOTICE file are for informational purposes only and
+       do not modify the License. You may add Your own attribution
+       notices within Derivative Works that You distribute, alongside
+       or as an addendum to the NOTICE text from the Work, provided
+       that such additional attribution notices cannot be construed
+       as modifying the License.
+
+   You may add Your own copyright statement to Your modifications and
+   may provide additional or different license terms and conditions
+   for use, reproduction, or distribution of Your modifications, or
+   for any such Derivative Works as a whole, provided Your use,
+   reproduction, and distribution of the Work otherwise complies with
+   the conditions stated in this License.
+
+5. Submission of Contributions. Unless You explicitly state otherwise,
+   any Contribution intentionally submitted for inclusion in the Work
+   by You to the Licensor shall be under the terms and conditions of
+   this License, without any additional terms or conditions.
+   Notwithstanding the above, nothing herein shall supersede or modify
+   the terms of any separate license agreement you may have executed
+   with Licensor regarding such Contributions.
+
+6. Trademarks. This License does not grant permission to use the trade
+   names, trademarks, service marks, or product names of the Licensor,
+   except as required for reasonable and customary use in describing the
+   origin of the Work and reproducing the content of the NOTICE file.
+
+7. Disclaimer of Warranty. Unless required by applicable law or
+   agreed to in writing, Licensor provides the Work (and each
+   Contributor provides its Contributions) on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+   implied, including, without limitation, any warranties or conditions
+   of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+   PARTICULAR PURPOSE. You are solely responsible for determining the
+   appropriateness of using or redistributing the Work and assume any
+   risks associated with Your exercise of permissions under this License.
+
+8. Limitation of Liability. In no event and under no legal theory,
+   whether in tort (including negligence), contract, or otherwise,
+   unless required by applicable law (such as deliberate and grossly
+   negligent acts) or agreed to in writing, shall any Contributor be
+   liable to You for damages, including any direct, indirect, special,
+   incidental, or consequential damages of any character arising as a
+   result of this License or out of the use or inability to use the
+   Work (including but not limited to damages for loss of goodwill,
+   work stoppage, computer failure or malfunction, or any and all
+   other commercial damages or losses), even if such Contributor
+   has been advised of the possibility of such damages.
+
+9. Accepting Warranty or Additional Liability. While redistributing
+   the Work or Derivative Works thereof, You may choose to offer,
+   and charge a fee for, acceptance of support, warranty, indemnity,
+   or other liability obligations and/or rights consistent with this
+   License. However, in accepting such obligations, You may act only
+   on Your own behalf and on Your sole responsibility, not on behalf of
+   any other Contributor, and only if You agree to indemnify,
+   defend, and hold each Contributor harmless for any liability
+   incurred by, or claims asserted against, such Contributor by reason
+   of your accepting any such warranty or additional liability.
+
+END OF TERMS AND CONDITIONS
+
+APPENDIX: How to apply the Apache License to your work.
+
+   To apply the Apache License to your work, attach the following
+   boilerplate notice, with the fields enclosed by brackets "[]"
+   replaced with your own identifying information. (Don\'t include
+   the brackets!)  The text should be enclosed in the appropriate
+   comment syntax for the file format. We also recommend that a
+   file or class name and description of purpose be included on the
+   same "printed page" as the copyright notice for easier
+   identification within third-party archives.
+
+Copyright [yyyy] [name of copyright owner]
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
+
+以下为本地来源归档 `C:\Users\82742\AppData\Local\Temp\hatch_feidudu_2qb5i705\NOTICE` 的完整 NOTICE 文本：
+
+```text
+HatchPet: Feidudu
+Copyright 2026 Feidudu contributors
+
+This repository includes adapted Sprite V2 build and validation tooling from
+HatchPet-CapybaraLulu-main. Copyright in that tooling remains with its original
+contributors and is used under the repository license.
+
+This is an independent, fan-made project. It is not affiliated with, endorsed by,
+or sponsored by OpenAI or Anthropic. Codex, ChatGPT, Claude, and Claude Code are
+names and marks of their respective owners.
+
+The Apache License applies to the copyright interests contributed to this
+repository. It does not grant rights in third-party names, marks, characters,
+visual-development materials, or other external assets. The internal art archive
+may contain platform marks or materials with separate authorship. Before a public
+or commercial release, maintainers are responsible for confirming that they have
+the rights needed to distribute the complete archive and resulting artwork.
+```
