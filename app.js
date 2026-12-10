@@ -11,6 +11,7 @@ const ICONS = {
 let items = [];
 let filteredItems = [];
 const DEFAULT_CATEGORY = "奶蛙";
+const PINNED_CATEGORIES = [DEFAULT_CATEGORY, "gemini-奶娃"];
 const categoryLabel = (name) => name === DEFAULT_CATEGORY ? "奶娃" : name;
 let category = DEFAULT_CATEGORY;
 let query = "";
@@ -94,7 +95,8 @@ async function copyLink(item) {
 }
 
 function renderCategories() {
-  const names = ["全部", ...new Set([DEFAULT_CATEGORY, ...items.map((item) => item.category)]), "我的收藏"];
+  const existing = new Set(items.map((item) => item.category));
+  const names = ["全部", ...new Set([...PINNED_CATEGORIES.filter((name) => existing.has(name)), ...items.map((item) => item.category)]), "我的收藏"];
   const fragment = document.createDocumentFragment();
   names.forEach((name) => {
     const button = element("button", `category${name === "我的收藏" ? " favorite-category" : ""}`);

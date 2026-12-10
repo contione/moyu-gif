@@ -22,6 +22,12 @@
 
 同日新增 `scripts/build_emoji_assets.py`：从完整鸭鸭 GIF 的角色区域生成 128×128 Emoji 专用 GIF，移除字幕与多余留白，控制每张小于 256 KB。网页「下载 Emoji」按钮指向 `assets/emojis/`；完整带字幕 GIF 仍用于网页播放。
 
+## gemini-奶娃：3D 多帧奶娃首批追加批次（3 张，规划 12 张）
+
+`gemini-naiwa-01.json` 是首批正式表情清单，`gemini-naiwa-01-prompts.json` 记录统一 3D 奶娃风格提示、首批 3 张及后续第 2 批 9 张场景规划，`gemini-naiwa-01-generation.json` 记录原画与各规格输出尺寸及 SHA256。
+
+本批原画通过 Gemini Image Generator（Nano Banana）在纯白底上生成：先建立统一 1024×1024 3D 奶娃参考形象，再参考该形象生成 1248×832 的 3×2 六帧连贯动作序列图（每格 416×416，无网格线与文字）。`scripts/build_gemini_naiwa.py` 对序列图执行脚底基准对齐与纯白背景净化，叠加双倍超采样漫画关键词字幕与阅读停顿；对标准单张原画加入落地锚定呼吸、柔顺摇摆和眨眼帧，统一导出 360px 标准 GIF、640px 聊天大图 GIF、256×256 无字幕紧凑 Emoji GIF（严格小于 256 KB）、640px 全彩 AVIF 预览（严格小于 256 KB）及 640px WebP 静态封面。原始无损 PNG 归档于 `assets/source/gemini-naiwa-*.png`。
+
 ## 下一批的替换方式
 
 为下一批准备 24 条清单，使用新的 ID 和对应的 `{id}.png`。先预检，再替换：

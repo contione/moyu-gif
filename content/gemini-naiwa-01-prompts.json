@@ -1,0 +1,38 @@
+{
+  "status": "wave-1-completed",
+  "category": "gemini-奶娃",
+  "tool": "Gemini Image Generator (Nano Banana)",
+  "characterStyle": "Chubby pear-shaped warm butter-yellow 3D soft-matte plush/vinyl creature with no separate neck, big oval cream-white belly patch, wide-set bulging mint-green frog eyes with glossy black pupils, expressive simple mouth, charcoal-brown stubby hands and webbed feet, clean studio lighting on solid pure white (#FFFFFF) background.",
+  "sheetLayout": "3x2 invisible grid (3 columns x 2 rows = 6 sequential looping poses, 3:2 landscape 1248x832 -> 416x416 cells), zero grid lines/borders/text/numbers/watermarks, generous white margin between cells.",
+  "wave1Completed": [
+    {
+      "id": "gemini-naiwa-salute",
+      "title": "收到，敬礼！",
+      "mode": "sheet_3x2",
+      "scene": "Playful energetic looping Salute & Hip Sway animation: right arm rising into crisp temple salute, hip pop left with beaming squint, center knee bounce, hip pop right, looping back smoothly."
+    },
+    {
+      "id": "gemini-naiwa-wipe",
+      "title": "帮你擦擦屏",
+      "mode": "sheet_3x2",
+      "scene": "Earnest helpful looping Screen Wipe animation: gripping a wooden-handled sky-blue & cream fluffy plush duster brush, sweeping enthusiastically left-to-right and down-across in a continuous figure-8 with golden sparkles."
+    },
+    {
+      "id": "gemini-naiwa-standby",
+      "title": "摸鱼待机中",
+      "mode": "idle_blink",
+      "scene": "Canonical 1024x1024 front three-quarter standing reference portrait animated locally with floor-anchored squash-and-stretch breathing, smooth left-right body sway, natural curved blinking eyelids, and pastel loading bubble."
+    }
+  ],
+  "wave2Planned": [
+    {"id": "gemini-naiwa-moyu", "title": "低调摸鱼中", "mode": "sheet_3x2", "scene": "Wearing tiny black sunglasses, sipping boba milk tea and holding a cute tiny blue toy fish while peeking sneakily left and right."},
+    {"id": "gemini-naiwa-typing", "title": "在改了在改了", "mode": "sheet_3x2", "scene": "Hunched frantically behind a sleek unbranded silver laptop furiously hammering the keyboard with both dark paws."},
+    {"id": "gemini-naiwa-dig", "title": "躺着挖窝窝", "mode": "sheet_3x2", "scene": "Lying lazily sideways on a plump red pillow scooping little brown dirt clods with a rustic mini wooden hoe."},
+    {"id": "gemini-naiwa-laugh", "title": "笑出鹅叫", "mode": "sheet_3x2", "scene": "Throwing head back, slapping its plump cream belly with both paws, shaking with hysterical uncontrollable laughter."},
+    {"id": "gemini-naiwa-offwork", "title": "到点光速跑路", "mode": "sheet_3x2", "scene": "Clutching a tiny commuter backpack, sprinting joyfully to the right with spinning legs and thrilled smile."},
+    {"id": "gemini-naiwa-brain-empty", "title": "大脑已离线", "mode": "sheet_3x2", "scene": "Sitting blankly staring into space with dizzy pastel stars floating above its dome head."},
+    {"id": "gemini-naiwa-popcorn", "title": "前排吃瓜", "mode": "sheet_3x2", "scene": "Hugging a red-and-white striped popcorn bucket, furiously munching while eyes dart side to side watching drama."},
+    {"id": "gemini-naiwa-dance", "title": "优雅扭一扭", "mode": "sheet_3x2", "scene": "Iconic goofy hip-sway dance with sassy alternating arm swings and wobbly chubby belly groove."},
+    {"id": "gemini-naiwa-thanks", "title": "谢谢老板", "mode": "sheet_3x2", "scene": "Beaming with starry eyes, happily bouncing and bowing while holding up a festive red envelope and heart gesture."}
+  ]
+}

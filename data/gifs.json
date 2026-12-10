@@ -1313,5 +1313,70 @@
     "motion": "在瀑布前盘坐，长剑立在身旁",
     "emoji": "assets/emojis/naiwa-waterfall-meditation.gif",
     "preview": "assets/previews/naiwa-waterfall-meditation.avif"
+  },
+  {
+    "id": "gemini-naiwa-salute",
+    "title": "收到，敬礼！",
+    "category": "gemini-奶娃",
+    "tags": [
+      "gemini-奶娃",
+      "奶娃",
+      "奶蛙",
+      "Gemini",
+      "收到",
+      "敬礼",
+      "好的",
+      "回复",
+      "职场"
+    ],
+    "file": "assets/gifs/gemini-naiwa-salute.gif",
+    "poster": "assets/posters/gemini-naiwa-salute.webp",
+    "motion": "6 帧原生动作敬礼摇摆 + 漫画关键词字幕",
+    "chat": "assets/chat/gemini-naiwa-salute.gif",
+    "emoji": "assets/emojis/gemini-naiwa-salute.gif",
+    "preview": "assets/previews/gemini-naiwa-salute.avif"
+  },
+  {
+    "id": "gemini-naiwa-wipe",
+    "title": "帮你擦擦屏",
+    "category": "gemini-奶娃",
+    "tags": [
+      "gemini-奶娃",
+      "奶娃",
+      "奶蛙",
+      "Gemini",
+      "擦屏",
+      "打扫",
+      "刷子",
+      "互动"
+    ],
+    "file": "assets/gifs/gemini-naiwa-wipe.gif",
+    "poster": "assets/posters/gemini-naiwa-wipe.webp",
+    "motion": "6 帧原生动作挥刷擦屏 + 闪光漫画字幕",
+    "chat": "assets/chat/gemini-naiwa-wipe.gif",
+    "emoji": "assets/emojis/gemini-naiwa-wipe.gif",
+    "preview": "assets/previews/gemini-naiwa-wipe.avif"
+  },
+  {
+    "id": "gemini-naiwa-standby",
+    "title": "摸鱼待机中",
+    "category": "gemini-奶娃",
+    "tags": [
+      "gemini-奶娃",
+      "奶娃",
+      "奶蛙",
+      "Gemini",
+      "摸鱼",
+      "待机",
+      "乖巧",
+      "打工",
+      "日常"
+    ],
+    "file": "assets/gifs/gemini-naiwa-standby.gif",
+    "poster": "assets/posters/gemini-naiwa-standby.webp",
+    "motion": "眨眼呼吸摇摆待机 + 摸鱼气泡字幕",
+    "chat": "assets/chat/gemini-naiwa-standby.gif",
+    "emoji": "assets/emojis/gemini-naiwa-standby.gif",
+    "preview": "assets/previews/gemini-naiwa-standby.avif"
   }
 ]

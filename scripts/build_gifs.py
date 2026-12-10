@@ -29,7 +29,7 @@ MAX_FILE_SIZE_BYTES = 2 * 1024 * 1024
 WHITE = (255, 255, 255)
 WHITE_THRESHOLD = 24
 DEFAULT_FONT = Path(r"C:\Windows\Fonts\msyhbd.ttc")
-ALLOWED_CATEGORIES = {"打工日常", "情绪发疯", "快乐吃瓜", "社交必备", "奶蛙", "肥嘟嘟"}
+ALLOWED_CATEGORIES = {"打工日常", "情绪发疯", "快乐吃瓜", "社交必备", "奶蛙", "肥嘟嘟", "gemini-奶娃"}
 REQUIRED_FIELDS = {"id", "title", "category", "tags", "file", "poster", "motion"}
 OPTIONAL_FIELDS = {"chat", "emoji", "source", "preview"}
 

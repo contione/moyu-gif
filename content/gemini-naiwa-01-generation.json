@@ -1,0 +1,157 @@
+{
+  "status": "wave-1-completed",
+  "generation_local_date": "2026-12-11",
+  "tool": "Gemini Image Generator (Nano Banana)",
+  "category": "gemini-奶娃",
+  "notes": "First wave of 3 Gemini Naiwa stickers (2 native 3x2 6-frame pose sprite sheets + 1 canonical 1024x1024 reference animated locally with floor-anchored breathing, sway, and blinking). Remaining 9 planned scenes queued for next wave after image quota reset.",
+  "postprocessing": "scripts/build_gemini_naiwa.py extracts floor-registered pure-white-background frames, renders supersampled comic keyword captions with reading hold, and exports 360px GIF, 640px chat GIF, tightly-cropped character-only <256KB Google Chat emoji GIF (up to 256px), 640px <256KB full-color AVIF preview, and 640px WebP poster.",
+  "assets": [
+    {
+      "id": "gemini-naiwa-salute",
+      "mode": "sheet_3x2",
+      "source": {
+        "filename": "assets/source/gemini-naiwa-salute.png",
+        "sha256": "60eb8f2085e8883f6e0d00ff3618461bcd1175e591d1f4e50dddb8088c9799ef",
+        "actual_dimensions": {
+          "width": 1248,
+          "height": 832
+        },
+        "mode": "RGB"
+      },
+      "outputs": {
+        "file": {
+          "path": "assets/gifs/gemini-naiwa-salute.gif",
+          "size": "360x360",
+          "bytes": 331195,
+          "frames": 12,
+          "sha256": "23bb76832e25a9277f2e442ef4146e15c6441ed62bf27196018bcfc24a2b95bb"
+        },
+        "chat": {
+          "path": "assets/chat/gemini-naiwa-salute.gif",
+          "size": "640x640",
+          "bytes": 854178,
+          "frames": 12,
+          "sha256": "d88670e1c4f07a01060bb530f179446762c6c166ebcfe1a4d251811efcfc5f71"
+        },
+        "emoji": {
+          "path": "assets/emojis/gemini-naiwa-salute.gif",
+          "size": "256x256",
+          "colors": 256,
+          "bytes": 108477,
+          "sha256": "0ce8d25970fc3c04b426a993131716e8e9bfccba1388003c6d09baf63ebd4e63"
+        },
+        "preview": {
+          "path": "assets/previews/gemini-naiwa-salute.avif",
+          "size": "640x640",
+          "quality": 86,
+          "bytes": 77337,
+          "sha256": "18f382e7ea236de56437e437e2292f88aa7135c455ef858229069fd8c4a5be44"
+        },
+        "poster": {
+          "path": "assets/posters/gemini-naiwa-salute.webp",
+          "size": "640x640",
+          "bytes": 18968,
+          "sha256": "789c665ed66fec6e1b5065fd4cdeeab5126e569d4def7de9418d9840bbf9c88b"
+        }
+      }
+    },
+    {
+      "id": "gemini-naiwa-wipe",
+      "mode": "sheet_3x2",
+      "source": {
+        "filename": "assets/source/gemini-naiwa-wipe.png",
+        "sha256": "8bdb56e45512c557df6ff865a957a355b6defca095de6e75daecd2950767c5c1",
+        "actual_dimensions": {
+          "width": 1248,
+          "height": 832
+        },
+        "mode": "RGB"
+      },
+      "outputs": {
+        "file": {
+          "path": "assets/gifs/gemini-naiwa-wipe.gif",
+          "size": "360x360",
+          "bytes": 344598,
+          "frames": 12,
+          "sha256": "fe615fce51580e2ee9aa4f5d512f23c95ffe95323ca36edb7e4931e2648ae31b"
+        },
+        "chat": {
+          "path": "assets/chat/gemini-naiwa-wipe.gif",
+          "size": "640x640",
+          "bytes": 884655,
+          "frames": 12,
+          "sha256": "259e708f7d43f84ecb4344a312da567503de9f73c1ae4a9b599da5f05befd525"
+        },
+        "emoji": {
+          "path": "assets/emojis/gemini-naiwa-wipe.gif",
+          "size": "256x256",
+          "colors": 256,
+          "bytes": 109517,
+          "sha256": "35c38a6020e8d1eb57a52697dd2679e85998a558086fa67ea58daae23f3d15ec"
+        },
+        "preview": {
+          "path": "assets/previews/gemini-naiwa-wipe.avif",
+          "size": "640x640",
+          "quality": 86,
+          "bytes": 130352,
+          "sha256": "68ec270b77a9356a37e4f5e6c43db71408205630c0f6b859d700159807788bb4"
+        },
+        "poster": {
+          "path": "assets/posters/gemini-naiwa-wipe.webp",
+          "size": "640x640",
+          "bytes": 26060,
+          "sha256": "09475d372c5b1a3c6ee4e3692b9ae8ee3b5247f18fc2d765bfafd9aa42b00d80"
+        }
+      }
+    },
+    {
+      "id": "gemini-naiwa-standby",
+      "mode": "idle_blink",
+      "source": {
+        "filename": "assets/source/gemini-naiwa-standby.png",
+        "sha256": "9b7027b84eefeb8a406536ccaa2cb2473964d1bcb85c413c1ac0cc32b4d539bf",
+        "actual_dimensions": {
+          "width": 1024,
+          "height": 1024
+        },
+        "mode": "RGB"
+      },
+      "outputs": {
+        "file": {
+          "path": "assets/gifs/gemini-naiwa-standby.gif",
+          "size": "360x360",
+          "bytes": 407173,
+          "frames": 16,
+          "sha256": "b1b8a71338e99eaeed0775afadb1dc47e0bd55cfa36abebacde8b462e3ba921e"
+        },
+        "chat": {
+          "path": "assets/chat/gemini-naiwa-standby.gif",
+          "size": "640x640",
+          "bytes": 985566,
+          "frames": 16,
+          "sha256": "2306a295c1c830392cf3be8e7ed8ec2ed38caf277a7451b97a749c3a346ded45"
+        },
+        "emoji": {
+          "path": "assets/emojis/gemini-naiwa-standby.gif",
+          "size": "256x256",
+          "colors": 256,
+          "bytes": 120047,
+          "sha256": "59ab4624b9c0b56a0e40357964a316b31c0b3415159710057d924f6474f5c6d6"
+        },
+        "preview": {
+          "path": "assets/previews/gemini-naiwa-standby.avif",
+          "size": "640x640",
+          "quality": 86,
+          "bytes": 51285,
+          "sha256": "49c2c08df35b4e2709931e580aab2dc3abeb5bb5d57155a3776cc0afae108963"
+        },
+        "poster": {
+          "path": "assets/posters/gemini-naiwa-standby.webp",
+          "size": "640x640",
+          "bytes": 18340,
+          "sha256": "e5acaf88a55f2978636db24a86fbe4e171eebbe479be266ae09cdc9a26679b70"
+        }
+      }
+    }
+  ]
+}

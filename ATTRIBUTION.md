@@ -1,5 +1,14 @@
 # 图片来源说明
 
+## 2026-12-11：gemini-奶娃 首批 3 张（新增 `gemini-奶娃` 分类）
+
+- 本批新增 3 张 `gemini-奶娃` 表情（加入后图库合计 85 张），既有 82 张素材保持不变。
+- 生成工具：Gemini Image Generator（Nano Banana）。视觉形象参考站内奶蛙表情包风格重新绘制为统一 3D 柔雾质感纯白底角色；不宣称奶蛙/奶龙相关 meme 角色原型为本项目原创或已取得第三方角色商业授权。
+- 原画归档：`assets/source/gemini-naiwa-salute.png`（1248×832，3×2 六帧敬礼摇摆动作序列图）、`assets/source/gemini-naiwa-wipe.png`（1248×832，3×2 六帧挥刷擦屏动作序列图）、`assets/source/gemini-naiwa-standby.png`（1024×1024 标准角色参考原画）。
+- 本地加工：`scripts/build_gemini_naiwa.py` 使用 Pillow、NumPy 与 OpenCV 执行帧切分、脚底对齐、纯白底净化、局部眨眼/呼吸摇摆形变与双倍超采样漫画关键词字幕渲染，导出 `assets/gifs/`（360×360 GIF）、`assets/chat/`（640×640 大图 GIF）、`assets/emojis/`（256×256 无字幕紧凑上传 Emoji GIF，严格小于 256,000 字节）、`assets/previews/`（640×640 全彩 AVIF 预览，严格小于 256,000 字节）与 `assets/posters/`（640×640 WebP 封面）。
+- 批次清单、提示词与哈希记录：`content/gemini-naiwa-01.json`、`content/gemini-naiwa-01-prompts.json`、`content/gemini-naiwa-01-generation.json`。
+- 本说明仅记录生成来源与加工方式，不构成对第三方衍生角色形象的商用许可；对外或商业使用前请自行核实权利状态。
+
 ## 2026-11-03：纯文字程序员梗 12 张
 
 - 本批新增 12 张纯文字 GIF；加入后图库合计 56 张。既有 44 张素材及其历史批次计数保持不变。
