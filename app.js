@@ -39,8 +39,13 @@ function toast(message) {
   toastTimer = setTimeout(() => byId("toast").classList.remove("visible"), 2600);
 }
 
-function imageUrl(item) {
-  return animated ? mainAssetUrl(item) : item.poster;
+function showImage(image, item) {
+  const urls = animated ? [item.preview, mainAssetUrl(item), item.poster].filter(Boolean) : [item.poster];
+  let position = 0;
+  image.onerror = () => {
+    if (++position < urls.length) image.src = urls[position];
+  };
+  image.src = urls[position];
 }
 
 function mainAssetUrl(item) {
@@ -117,18 +122,12 @@ function makeCard(item) {
   const open = element("button", "card-open");
   open.setAttribute("aria-label", `预览：${item.title}`);
   const image = element("img");
-  image.src = imageUrl(item);
+  showImage(image, item);
   image.alt = item.title;
   image.width = 320;
   image.height = 320;
   image.loading = "lazy";
   image.decoding = "async";
-  image.addEventListener("error", () => {
-    if (!image.dataset.failed) {
-      image.dataset.failed = "true";
-      image.src = item.poster;
-    }
-  });
   open.append(image);
   open.addEventListener("click", () => openPreview(item));
   const favorite = element("button", "favorite-button");
@@ -188,7 +187,7 @@ function previewCollection() {
 
 function openPreview(item) {
   currentItem = item;
-  byId("preview-image").src = imageUrl(item);
+  showImage(byId("preview-image"), item);
   byId("preview-image").alt = item.title;
   byId("preview-title").textContent = item.title;
   byId("preview-category").textContent = item.category;
@@ -198,6 +197,14 @@ function openPreview(item) {
   byId("preview-download").textContent = mainDownloadLabel(item);
   byId("preview-download").setAttribute("aria-label", `${mainDownloadLabel(item)}：${item.title}`);
   const previewEmojiDownload = byId("preview-emoji-download");
+  const fullMotion = byId("preview-motion-download");
+  fullMotion.hidden = !item.preview;
+  if (item.preview) {
+    fullMotion.href = item.preview;
+    fullMotion.download = `${item.id}.avif`;
+  } else {
+    fullMotion.removeAttribute("href");
+  }
   previewEmojiDownload.hidden = !item.emoji;
   if (item.emoji) {
     previewEmojiDownload.href = item.emoji;
@@ -222,9 +229,9 @@ function updateMotion() {
   byId("motion-label").textContent = animated ? "动起来" : "静一静";
   document.querySelectorAll(".card").forEach((card) => {
     const item = items.find((entry) => entry.id === card.dataset.id);
-    if (item) card.querySelector("img").src = imageUrl(item);
+    if (item) showImage(card.querySelector("img"), item);
   });
-  if (currentItem) byId("preview-image").src = imageUrl(currentItem);
+  if (currentItem) showImage(byId("preview-image"), currentItem);
 }
 
 byId("search").addEventListener("input", (event) => {
@@ -277,6 +284,7 @@ function validateData(data) {
   for (const item of data) {
     const validOptionalAsset = (value, pattern) => value === undefined || (typeof value === "string" && pattern.test(value));
     if (!item || !/^[a-z0-9-]+$/.test(item.id) || ids.has(item.id) || typeof item.title !== "string" || typeof item.category !== "string" || !Array.isArray(item.tags) || item.tags.some((tag) => typeof tag !== "string") || !/^assets\/gifs\/[a-z0-9-]+\.gif$/.test(item.file) || !/^assets\/posters\/[a-z0-9-]+\.(webp|png|jpg)$/.test(item.poster) || !validOptionalAsset(item.chat, /^assets\/chat\/[a-z0-9-]+\.gif$/) || !validOptionalAsset(item.emoji, /^assets\/emojis\/[a-z0-9-]+\.gif$/)) throw new Error("表情清单存在无效或重复条目");
+    if (item.preview !== undefined && item.preview !== `assets/previews/${item.id}.avif`) throw new Error("清晰动图路径无效");
     ids.add(item.id);
   }
   return data;

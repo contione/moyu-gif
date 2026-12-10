@@ -34,7 +34,7 @@ from replace_ai_batch import (
 
 LIVE_FILES = ("data/gifs.json", "assets/moyu-gifs.zip")
 WATCHED_PATHS = (*LIVE_FILES, *STATIC_SITE_FILES, "assets/gifs", "assets/posters", "assets/source", "_site")
-OPTIONAL_FIELDS = {"chat", "emoji", "source"}
+OPTIONAL_FIELDS = {"chat", "emoji", "source", "preview"}
 
 
 def parse_args() -> argparse.Namespace:

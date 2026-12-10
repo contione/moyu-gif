@@ -31,7 +31,7 @@ WHITE_THRESHOLD = 24
 DEFAULT_FONT = Path(r"C:\Windows\Fonts\msyhbd.ttc")
 ALLOWED_CATEGORIES = {"打工日常", "情绪发疯", "快乐吃瓜", "社交必备", "奶蛙", "肥嘟嘟"}
 REQUIRED_FIELDS = {"id", "title", "category", "tags", "file", "poster", "motion"}
-OPTIONAL_FIELDS = {"chat", "emoji", "source"}
+OPTIONAL_FIELDS = {"chat", "emoji", "source", "preview"}
 
 
 def parse_args() -> argparse.Namespace:

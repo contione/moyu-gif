@@ -51,6 +51,17 @@ def main():
                 raise ValueError(f"All frames identical: {identifier}")
         with Image.open(ROOT / record["poster"]) as image:
             image.verify()
+        if "preview" in record:
+            relative = record["preview"]
+            if relative != f"assets/previews/{identifier}.avif":
+                raise ValueError(f"Invalid preview path: {identifier}")
+            source = ROOT / relative
+            with Image.open(source) as image:
+                if image.format != "AVIF" or image.n_frames < 2 or source.stat().st_size >= 256000:
+                    raise ValueError(f"Invalid animated AVIF preview: {identifier}")
+                image.seek(image.n_frames - 1)
+                image.load()
+            sources.append(source)
         for field, directory, size, max_bytes in (("chat", "chat", 640, 8 * 1024 * 1024), ("emoji", "emojis", 128, 256 * 1024)):
             if field not in record:
                 continue
@@ -76,9 +87,9 @@ def main():
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as bundle:
         for record in records:
             bundle.write(ROOT / record["file"], f"gifs/{record['id']}.gif")
-            for field, directory in (("chat", "chat-large"), ("emoji", "emojis")):
+            for field, directory in (("chat", "chat-large"), ("emoji", "emojis"), ("preview", "previews")):
                 if field in record:
-                    bundle.write(ROOT / record[field], f"{directory}/{record['id']}.gif")
+                    bundle.write(ROOT / record[field], f"{directory}/{Path(record[field]).name}")
         bundle.write(ROOT / "ATTRIBUTION.md", "ATTRIBUTION.md")
     target = ROOT / "_site"
     if target.exists():
