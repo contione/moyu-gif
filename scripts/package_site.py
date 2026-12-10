@@ -91,7 +91,7 @@ def main():
                 image.seek(image.n_frames - 1)
                 image.load()
             sources.append(source)
-        for field, directory, size, max_bytes in (("chat", "chat", 640, 8 * 1024 * 1024), ("emoji", "emojis", 128, 256_000)):
+        for field, directory, size, max_bytes in (("chat", "chat", 640, 8 * 1024 * 1024), ("emoji", "emojis", 256, 256_000)):
             if field not in record:
                 continue
             relative = record[field]
