@@ -1244,5 +1244,69 @@
     "poster": "assets/posters/naiwa-dig-pit.webp",
     "motion": "枕着红枕头侧躺，用锄头刨土再起身",
     "emoji": "assets/emojis/naiwa-dig-pit.gif"
+  },
+  {
+    "id": "naiwa-show-sole",
+    "title": "给你看脚掌",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "热门奶蛙",
+      "抬脚",
+      "脚掌",
+      "怼脸"
+    ],
+    "file": "assets/gifs/naiwa-show-sole.gif",
+    "poster": "assets/posters/naiwa-show-sole.webp",
+    "motion": "把脚掌抬向镜头",
+    "emoji": "assets/emojis/naiwa-show-sole.gif"
+  },
+  {
+    "id": "naiwa-salute",
+    "title": "收到，敬礼",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "热门奶蛙",
+      "敬礼",
+      "收到",
+      "回复"
+    ],
+    "file": "assets/gifs/naiwa-salute.gif",
+    "poster": "assets/posters/naiwa-salute.webp",
+    "motion": "抬手敬礼，身体跟着摇摆",
+    "emoji": "assets/emojis/naiwa-salute.gif"
+  },
+  {
+    "id": "naiwa-clean-screen",
+    "title": "帮你擦屏",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "热门奶蛙",
+      "擦屏",
+      "打扫",
+      "刷子"
+    ],
+    "file": "assets/gifs/naiwa-clean-screen.gif",
+    "poster": "assets/posters/naiwa-clean-screen.webp",
+    "motion": "伸出长柄绒刷来回擦镜头",
+    "emoji": "assets/emojis/naiwa-clean-screen.gif"
+  },
+  {
+    "id": "naiwa-waterfall-meditation",
+    "title": "瀑布前打坐",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "热门奶蛙",
+      "打坐",
+      "修仙",
+      "冥想"
+    ],
+    "file": "assets/gifs/naiwa-waterfall-meditation.gif",
+    "poster": "assets/posters/naiwa-waterfall-meditation.webp",
+    "motion": "在瀑布前盘坐，长剑立在身旁",
+    "emoji": "assets/emojis/naiwa-waterfall-meditation.gif"
   }
 ]

@@ -115,6 +115,15 @@ NaiwaHub 对上述条目显示“素材权利：尚未核实，权利归相应�
 
 `naiwa-dig-pit.gif` 来源：[SOOGIF 奶龙挖洞](https://www.soogif.com/materialPage/uPsJvEJUEO4)。从 240×240 原 GIF 导出封面、192×192 下载 GIF 和 128×128 Emoji。两份动图均保留完整 5 秒循环，文件均小于 256 KB；尚未核实公开再分发授权。
 
+## 热门奶蛙单张追加（4 张）
+
+选自 2026-12-10 奶蛙 Hub 图库的「热门」排序，序号为该次站内排序位置，不代表下载次数或全网排行。下载版和 Emoji 均从来源动图另行压缩至 256 KB 以内；公开再分发授权尚未核实。
+
+- `naiwa-show-sole.gif`（给你看脚掌）：[来源条目](https://naiwahub.com/zh/memes/dot-naiwa-0345)，热门排序第 16 项。
+- `naiwa-salute.gif`（收到，敬礼）：[来源条目](https://naiwahub.com/zh/memes/nw53)，热门排序第 23 项。
+- `naiwa-clean-screen.gif`（帮你擦屏）：[来源条目](https://naiwahub.com/zh/memes/dot-naiwa-1067)，热门排序第 52 项。
+- `naiwa-waterfall-meditation.gif`（瀑布前打坐）：[来源条目](https://naiwahub.com/zh/memes/gh-nailong-memes-bbf3b79e8b18)，热门排序第 57 项。
+
 ## 本批肥嘟嘟 GIF 来源（8 张）
 
 本批原始素材来自 <https://github.com/peibingchen/You-are-really-bold>，固定到提交 `4398a97bb2212919f530b1e168ae2828c477b0eb` 的 `assets/runtime-previews/` 目录。下列原始 WebP 按原动作转码为 GIF；封面和紧凑 Emoji 从对应结果导出，未添加 `chat` 资源。部分 GIF 另制作衍生聊天字幕，仅用于本项目展示，不改变原始素材的来源记录。
