@@ -1226,5 +1226,23 @@
     "poster": "assets/posters/feidudu-running.webp",
     "motion": "奔跑",
     "emoji": "assets/emojis/feidudu-running.gif"
+  },
+  {
+    "id": "naiwa-dig-pit",
+    "title": "躺着挖窝窝",
+    "category": "奶蛙",
+    "tags": [
+      "奶蛙",
+      "奶龙",
+      "挖窝窝",
+      "挖坑",
+      "锄头",
+      "躺着",
+      "刨土"
+    ],
+    "file": "assets/gifs/naiwa-dig-pit.gif",
+    "poster": "assets/posters/naiwa-dig-pit.webp",
+    "motion": "枕着红枕头侧躺，用锄头刨土再起身",
+    "emoji": "assets/emojis/naiwa-dig-pit.gif"
   }
 ]

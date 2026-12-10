@@ -111,6 +111,10 @@ SOFTWARE.
 
 NaiwaHub 对上述条目显示“素材权利：尚未核实，权利归相应权利人”。其社区条款同时明确：素材可供下载不代表取得商用、改编、商标、肖像或其他用途的许可；网站代码许可证不适用于第三方图片，原来源附带的许可条件继续保留。因此，本节是来源与署名记录，不构成对 13 张 GIF 的再分发或商业使用授权；实际发布前仍应核对具体图片权利人及许可。
 
+### 单张追加：躺着挖窝窝
+
+`naiwa-dig-pit.gif` 来源：[SOOGIF 奶龙挖洞](https://www.soogif.com/materialPage/uPsJvEJUEO4)。保留原 GIF，另导出封面和紧凑 Emoji；尚未核实公开再分发授权。
+
 ## 本批肥嘟嘟 GIF 来源（8 张）
 
 本批原始素材来自 <https://github.com/peibingchen/You-are-really-bold>，固定到提交 `4398a97bb2212919f530b1e168ae2828c477b0eb` 的 `assets/runtime-previews/` 目录。下列原始 WebP 按原动作转码为 GIF；封面和紧凑 Emoji 从对应结果导出，未添加 `chat` 资源。部分 GIF 另制作衍生聊天字幕，仅用于本项目展示，不改变原始素材的来源记录。
