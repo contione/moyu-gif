@@ -10,7 +10,7 @@ from PIL import Image, ImageChops, ImageSequence
 
 
 OUTPUT_SIZE = 128
-MAX_BYTES = 256 * 1024
+MAX_BYTES = 256_000
 SUBTITLE_FRACTION = 0.23
 WHITE_THRESHOLD = 245
 

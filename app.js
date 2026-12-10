@@ -10,7 +10,9 @@ const ICONS = {
 };
 let items = [];
 let filteredItems = [];
-let category = "全部";
+const DEFAULT_CATEGORY = "奶蛙";
+const categoryLabel = (name) => name === DEFAULT_CATEGORY ? "奶娃" : name;
+let category = DEFAULT_CATEGORY;
 let query = "";
 let favorites = new Set();
 let animated = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -92,13 +94,13 @@ async function copyLink(item) {
 }
 
 function renderCategories() {
-  const names = ["全部", ...new Set(items.map((item) => item.category)), "我的收藏"];
+  const names = ["全部", ...new Set([DEFAULT_CATEGORY, ...items.map((item) => item.category)]), "我的收藏"];
   const fragment = document.createDocumentFragment();
   names.forEach((name) => {
     const button = element("button", `category${name === "我的收藏" ? " favorite-category" : ""}`);
     button.setAttribute("aria-pressed", String(category === name));
     if (name === "我的收藏") button.innerHTML = ICONS.heart;
-    button.append(document.createTextNode(name));
+    button.append(document.createTextNode(categoryLabel(name)));
     if (name === "全部" || name === "我的收藏") {
       const count = name === "全部" ? items.length : items.filter((item) => favorites.has(item.id)).length;
       button.append(element("span", "category-count", String(count)));
@@ -137,7 +139,7 @@ function makeCard(item) {
   art.append(open, favorite);
   const content = element("div", "card-content");
   const heading = element("div", "card-heading");
-  heading.append(element("h2", "card-title", item.title), element("span", "card-category", item.category));
+  heading.append(element("h2", "card-title", item.title), element("span", "card-category", categoryLabel(item.category)));
   const actions = element("div", "card-actions");
   const copy = element("button", "button dark");
   copy.innerHTML = ICONS.copy;
@@ -161,6 +163,15 @@ function makeCard(item) {
     emojiDownload.setAttribute("aria-label", `下载 Emoji：${item.title}`);
     actions.append(emojiDownload);
   }
+  if (item.id === "naiwa-dig-pit") {
+    for (const [ext, label] of [["gif", "下载小动图 GIF"], ["jpg", "下载静态 JPG"]]) {
+      const link = element("a", "button outline");
+      link.href = versionUrl(`samples/emoji-upload/naiwa-64.${ext}`, item.sampleVersions?.[ext]);
+      link.download = `${item.id}-64.${ext}`;
+      link.textContent = label;
+      actions.append(link);
+    }
+  }
   content.append(heading, actions);
   card.append(art, content);
   return card;
@@ -170,7 +181,7 @@ function renderGallery() {
   const terms = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   filteredItems = items.filter((item) => {
     const matchesCategory = category === "全部" || (category === "我的收藏" ? favorites.has(item.id) : item.category === category);
-    const searchable = `${item.title} ${item.category} ${item.tags.join(" ")}`.toLocaleLowerCase();
+    const searchable = `${item.title} ${item.category} ${categoryLabel(item.category)} ${item.tags.join(" ")}`.toLocaleLowerCase();
     return matchesCategory && terms.every((term) => searchable.includes(term));
   });
   byId("gallery").replaceChildren(...filteredItems.map(makeCard));
@@ -190,7 +201,7 @@ function openPreview(item) {
   showImage(byId("preview-image"), item);
   byId("preview-image").alt = item.title;
   byId("preview-title").textContent = item.title;
-  byId("preview-category").textContent = item.category;
+  byId("preview-category").textContent = categoryLabel(item.category);
   byId("preview-tags").textContent = item.tags.map((tag) => `#${tag}`).join("  ");
   byId("preview-download").href = mainAssetUrl(item);
   byId("preview-download").download = `${item.id}.gif`;
@@ -290,14 +301,42 @@ function validateData(data) {
   return data;
 }
 
+function versionUrl(path, revision) {
+  return /^[0-9a-f]{16}$/.test(revision) ? `${path}?v=${revision}` : path;
+}
+
+async function checkRelease() {
+  const current = document.documentElement.dataset.release;
+  if (!current) return false;
+  try {
+    const response = await fetch("version.json", { cache: "no-cache", signal: AbortSignal.timeout(2500) });
+    if (!response.ok) return false;
+    const { release } = await response.json();
+    const url = new URL(location.href);
+    if (/^[0-9a-f]{16}$/.test(release) && release !== current && url.searchParams.get("v") !== release) {
+      url.searchParams.set("v", release);
+      location.replace(url.href);
+      return true;
+    }
+  } catch {
+    return false;
+  }
+  return false;
+}
+
 async function loadData() {
   byId("random-button").disabled = true;
   byId("result-count").textContent = "补给加载中…";
   byId("empty-state").hidden = true;
   try {
-    const response = await fetch("data/gifs.json");
+    const response = await fetch(versionUrl("data/gifs.json", document.documentElement.dataset.manifest));
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     items = validateData(await response.json());
+    for (const item of items) {
+      for (const field of ["file", "poster", "chat", "emoji", "preview"]) {
+        if (item[field]) item[field] = versionUrl(item[field], item.versions?.[field]);
+      }
+    }
     loaded = true;
     byId("reset-button").textContent = "看看全部表情";
     renderCategories();
@@ -314,4 +353,4 @@ async function loadData() {
 }
 
 updateMotion();
-loadData();
+checkRelease().then((redirecting) => { if (!redirecting) loadData(); });

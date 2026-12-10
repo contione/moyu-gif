@@ -1,3 +1,4 @@
+import hashlib
 import json
 import re
 import shutil
@@ -8,6 +9,34 @@ from PIL import Image
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def revision(data):
+    return hashlib.sha256(data).hexdigest()[:16]
+
+
+def version_site(target, records, samples):
+    def file_revision(path):
+        return revision((target / path).read_bytes())
+
+    for record in records:
+        record["versions"] = {key: file_revision(record[key]) for key in
+                              ("file", "poster", "chat", "emoji", "preview") if key in record}
+        if record["id"] == "naiwa-dig-pit":
+            record["sampleVersions"] = {sample.suffix[1:]: file_revision(sample.relative_to(ROOT)) for sample in samples}
+    catalog = target / "data/gifs.json"
+    catalog.write_bytes(json.dumps(records, ensure_ascii=False, separators=(",", ":")).encode())
+    page = target / "index.html"
+    html = page.read_text(encoding="utf-8")
+    for path in ("favicon.svg", "styles.css", "app.js"):
+        html = html.replace(f'"{path}"', f'"{path}?v={file_revision(path)}"')
+    manifest = file_revision("data/gifs.json")
+    html = html.replace('<html lang="zh-CN"', f'<html data-manifest="{manifest}" lang="zh-CN"')
+    release = revision((html + file_revision("ATTRIBUTION.md")).encode())
+    html = html.replace('<html data-manifest=', f'<html data-release="{release}" data-manifest=')
+    html = html.replace('"assets/moyu-gifs.zip"', f'"assets/moyu-gifs.zip?v={release}"')
+    page.write_text(html, encoding="utf-8")
+    (target / "version.json").write_text(json.dumps({"release": release}), encoding="utf-8")
 
 
 def main():
@@ -62,7 +91,7 @@ def main():
                 image.seek(image.n_frames - 1)
                 image.load()
             sources.append(source)
-        for field, directory, size, max_bytes in (("chat", "chat", 640, 8 * 1024 * 1024), ("emoji", "emojis", 128, 256 * 1024)):
+        for field, directory, size, max_bytes in (("chat", "chat", 640, 8 * 1024 * 1024), ("emoji", "emojis", 128, 256_000)):
             if field not in record:
                 continue
             relative = record[field]
@@ -84,6 +113,19 @@ def main():
                 if len(hashes) < 2 or duration <= 0:
                     raise ValueError(f"Missing animation in {field}: {identifier}")
             sources.append(source)
+    upload_samples = []
+    for ext, expected_format in (("gif", "GIF"), ("jpg", "JPEG")):
+        sample = ROOT / f"samples/emoji-upload/naiwa-64.{ext}"
+        with Image.open(sample) as image:
+            if image.format != expected_format or image.size != (64, 64) or sample.stat().st_size >= 256_000:
+                raise ValueError(f"Invalid upload sample: {sample}")
+            if ext == "gif" and image.n_frames < 2:
+                raise ValueError(f"Not animated: {sample}")
+            for frame in range(getattr(image, "n_frames", 1)):
+                image.seek(frame)
+                image.load()
+        upload_samples.append(sample)
+    sources.extend(upload_samples)
     archive = ROOT / "assets/moyu-gifs.zip"
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as bundle:
         for record in records:
@@ -91,6 +133,8 @@ def main():
             for field, directory in (("chat", "chat-large"), ("emoji", "emojis"), ("preview", "previews")):
                 if field in record:
                     bundle.write(ROOT / record[field], f"{directory}/{Path(record[field]).name}")
+        for sample in upload_samples:
+            bundle.write(sample, f"emojis/naiwa-dig-pit-64{sample.suffix}")
         bundle.write(ROOT / "ATTRIBUTION.md", "ATTRIBUTION.md")
     target = ROOT / "_site"
     if target.exists():
@@ -104,6 +148,7 @@ def main():
         destination = target / source.relative_to(ROOT)
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, destination)
+    version_site(target, records, upload_samples)
     print(f"Validated {len(records)} animated GIFs, created ZIP and static site: {target}")
 
 
