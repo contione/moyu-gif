@@ -72,7 +72,8 @@ def main():
             if not source.is_file() or source.stat().st_size >= max_bytes:
                 raise ValueError(f"Missing or oversized {field}: {identifier}")
             with Image.open(source) as image:
-                if image.format != "GIF" or image.size != (size, size) or image.n_frames < 2 or image.info.get("loop") != 0:
+                valid_size = image.size == (size, size) if field == "chat" else image.width == image.height and 64 <= image.width <= size
+                if image.format != "GIF" or not valid_size or image.n_frames < 2 or image.info.get("loop") != 0:
                     raise ValueError(f"Invalid {field} GIF: {identifier}")
                 hashes = set()
                 duration = 0
