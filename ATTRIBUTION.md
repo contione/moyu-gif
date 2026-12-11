@@ -122,7 +122,7 @@ NaiwaHub 对上述条目显示“素材权利：尚未核实，权利归相应�
 
 ### 单张追加：躺着挖窝窝
 
-`naiwa-dig-pit.gif` 来源：[SOOGIF 奶龙挖洞](https://www.soogif.com/materialPage/uPsJvEJUEO4)。普通 GIF 和全帧预览保留完整 5 秒；上传专用 Emoji 从全帧预览逐帧转码，112×112、100 帧、每帧 50 毫秒，包含起身、挪位和重新躺下的动作。文件均小于 256 KB；尚未核实公开再分发授权。
+`naiwa-dig-pit.gif` 来源：[SOOGIF 奶龙挖洞](https://www.soogif.com/materialPage/uPsJvEJUEO4)。普通 GIF 和全帧预览保留完整 5 秒；上传专用 Emoji（112×112）与 64×64 小动图备选（`samples/emoji-upload/naiwa-64.gif`）均从全帧预览逐帧转码，保留全部 100 帧、每帧 50 毫秒，包含起身、挪枕头和重新躺下的完整动作。文件均小于 256 KB；尚未核实公开再分发授权。
 
 ## 热门奶蛙单张追加（4 张）
 
